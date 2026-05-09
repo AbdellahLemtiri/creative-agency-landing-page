@@ -86,3 +86,117 @@ body {
 .get-started-btn:hover {
     background: #1d4ed8;
 }
+
+
+
+
+/* =============================================
+   HERO SECTION
+   ============================================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 80px 80px 120px;
+    gap: 60px;
+}
+
+.hero-left {
+    flex: 1;
+    max-width: 550px;
+}
+
+.hero-subtitle {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.hero-title {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #1a1a2e;
+    margin-bottom: 24px;
+}
+
+.hero-description {
+    font-size: 17px;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 32px;
+}
+
+.signup-form {
+    display: flex;
+    gap: 0;
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.signup-form input {
+    flex: 1;
+    padding: 16px 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px 0 0 6px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+}
+
+.signup-form input::placeholder {
+    color: #9ca3af;
+}
+
+.signup-form button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 16px 64px;
+    border-radius: 0 6px 6px 0;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.signup-form button:hover {
+    background: #1d4ed8;
+}
+
+.hero-features {
+    display: flex;
+    gap: 24px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #666;
+}
+
+.check-icon {
+    width: 18px;
+    height: 18px;
+    background: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 11px;
+}
+
+.hero-right {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 550px;
+}
