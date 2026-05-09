@@ -200,3 +200,250 @@ body {
     align-items: center;
     min-height: 550px;
 }
+
+
+
+/* =============================================
+   HERO DASHBOARD & GRAPHICS (RIGHT SIDE)
+   ============================================= */
+
+/* Formes d'arrière-plan */
+.yellow-circle {
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background-color: #ffd84d;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+.shape-circle {
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    z-index: 0;
+}
+
+/* Conteneur principal du Dashboard */
+.dashboard-container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 600px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    position: relative;
+}
+
+/* Style global des cartes */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* --- Carte Graphique (Activity) --- */
+.chart-card {
+    grid-column: 1 / -1; /* Prend toute la largeur */
+    padding: 24px;
+}
+
+.chart-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.chart-title {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.chart-body {
+    display: flex;
+    gap: 15px;
+    height: 180px;
+}
+
+.chart-y-labels {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #999;
+    padding-bottom: 20px;
+}
+
+.chart-plot {
+    flex: 1;
+    position: relative;
+}
+
+.chart-grid {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cg-line {
+    border-bottom: 1px dashed #eee;
+    width: 100%;
+}
+
+.chart-columns {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 100%;
+    padding-bottom: 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.chart-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.chart-bar-wrap {
+    height: 155px;
+    width: 12px;
+    background: #f3f4f6;
+    border-radius: 20px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+/* Animation des barres du graphique */
+.chart-bar {
+    width: 100%;
+    background: #e5e7eb;
+    border-radius: 20px;
+    height: 0; /* Commence à 0 pour l'animation */
+    animation: growBar 1s ease forwards;
+}
+
+.active-bar {
+    background: #2563eb;
+    position: relative;
+}
+
+@keyframes growBar {
+    to { height: var(--h); }
+}
+
+.col-label {
+    font-size: 11px;
+    color: #999;
+    margin-top: 10px;
+    opacity: 0;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* --- Petites Cartes (Time, Tasks, Todo, Completed) --- */
+.time-card, .todo-card, .completed-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.time-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #666;
+}
+
+.time-value {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.time-value span {
+    font-size: 16px;
+    color: #666;
+    font-weight: 500;
+}
+
+.tasks-card-hidden {
+    display: none; /* Caché par défaut comme dans l'original, on l'animera plus tard si besoin */
+}
+
+.todo-card h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.todo-info {
+    flex: 1;
+}
+
+.todo-name {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.todo-date {
+    font-size: 11px;
+    color: #999;
+}
+
+.todo-time {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.completed-card {
+    justify-content: center;
+    align-items: center;
+    background: #1a1a2e;
+    color: white;
+}
+
+.completed-value {
+    font-size: 42px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* Responsivité de base pour le Hero */
+@media (max-width: 1024px) {
+    .hero {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+    .hero-right {
+        margin-top: 60px;
+        width: 100%;
+    }
+}
