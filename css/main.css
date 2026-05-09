@@ -1,5 +1,5 @@
 /* =============================================
-   MIXLAND - CSS STYLESHEET
+    GLOBAL STYLES
    ============================================= */
 
 * {
@@ -16,7 +16,7 @@ body {
 }
 
 /* =============================================
-   NAVBAR
+    basic  styles for links and buttons
    ============================================= */
 .navbar {
     display: flex;
@@ -86,7 +86,7 @@ body {
 }
 
 /* =============================================
-   HERO SECTION
+     FOR HERO SECTION
    ============================================= */
 .hero {
     display: flex;
@@ -249,16 +249,6 @@ body {
     opacity: 0.3;
 }
 
-
-
-
-
-/* =============================================
-    DASHBOARD
-   ============================================= */
-
-
-
 .dashboard-container {
     position: relative;
     z-index: 3;
@@ -330,15 +320,6 @@ body {
     z-index: 10;
     white-space: nowrap;
 }
-
-
-
-/* =============================================
-    SC45
-   ============================================= */
-
-
-
 
 .chart-tooltip::after {
     content: '';
@@ -580,14 +561,6 @@ body {
     font-size: 12px;
 }
 
-
-/* =============================================
-    END OF SC45
-   ============================================= */
-
-
-
-
 .completed-badge img {
     width: 16px;
     height: 16px;
@@ -724,10 +697,6 @@ body {
     }
 }
 
-
-
-
-
 .bar-dot {
     position: absolute;
     top: -6px;
@@ -796,7 +765,7 @@ body {
 }
 
 /* =============================================
-   FEATURE SECTION - Cards
+   FEATURE SECTION - Cards L-229
    ============================================= */
 .feature-section {
     max-width: 1200px;
@@ -1015,7 +984,7 @@ body {
 }
 
 /* =============================================
-   CONTENT SECTION 1
+   CONTENT SECTION I
    ============================================= */
 .content-1-section {
     display: flex;
@@ -1281,7 +1250,7 @@ body {
 }
 
 /* =============================================
-   CONTENT SECTION 2
+   CONTENT SECTION II
    ============================================= */
 .content-2-section {
     display: flex;
@@ -1516,7 +1485,7 @@ body {
 }
 
 /* =============================================
-   TESTIMONIAL SECTION
+   TESTIMONIAL SECTION III
    ============================================= */
 .testimonial-section {
     background: #2563eb;
@@ -1716,12 +1685,8 @@ body {
     transform: translateY(-8px);
 }
 
-
-
-
-
 /* =============================================
-   BLOG SECTION
+   BLOG SECTION IIII
    ============================================= */
 .blog-section {
     max-width: 1100px;
@@ -1799,7 +1764,7 @@ body {
 }
 
 /* =============================================
-   CTA SECTION
+   CTA SECTION IIIII
    ============================================= */
 .cta-section {
     background: #fbbf24;
@@ -1935,7 +1900,7 @@ body {
 }
 
 /* =============================================
-   FOOTER
+   FOOTER fINAL
    ============================================= */
 .footer-section {
     background: #ffffff;
