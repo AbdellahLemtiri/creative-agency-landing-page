@@ -27,209 +27,153 @@
 
     <!-- hero section -->
 
-    <section class="hero">
-      <div class="hero-left">
-        <p class="hero-subtitle">Manage your time easily</p>
-        <h1 class="hero-title">Track your time and work wisely</h1>
-        <p class="hero-description">There is a time management facility through this modern software. Effective time management allows you to achieve great results.</p>
+   <section class="hero">
+  <div class="hero-left" data-reveal="left">
+    <p class="hero-subtitle">Manage your time easily</p>
+    <h1 class="hero-title">Track your time and work wisely</h1>
+    <p class="hero-description">There is a time management facility through this modern software. Effective time management allows you to achieve great results.</p>
 
-        <div class="signup-form">
-          <input type="email" placeholder="Enter your email here" />
-          <button>Sign Up</button>
-        </div>
+    <div class="signup-form">
+      <input type="email" placeholder="Enter your email here" />
+      <button>Sign Up</button>
+    </div>
 
-        <div class="hero-features">
-          <div class="feature-item">
-            <div class="check-icon">&#10003;</div>
-            <span>No credit card is required</span>
-          </div>
-          <div class="feature-item">
-            <div class="check-icon">&#10003;</div>
-            <span>Get 15 days free trial</span>
-          </div>
-        </div>
+    <div class="hero-features">
+      <div class="feature-item">
+        <div class="check-icon">&#10003;</div>
+        <span>No credit card is required</span>
       </div>
+      <div class="feature-item">
+        <div class="check-icon">&#10003;</div>
+        <span>Get 15 days free trial</span>
+      </div>
+    </div>
+  </div>
 
-      <div class="hero-right">
-        <div class="yellow-circle"></div>
-        <div class="shape-circle">
-          <div class="shape-1"></div>
-          <div class="shape-2"></div>
-          <div class="shape-3"></div>
-        </div>
-        <div class="dashboard-container">
-          <div class="dashboard-grid">
-            <div class="card chart-card" id="heroChartCard">
-              <div class="chart-header">
-                <span class="chart-title">Activity</span>
-              </div>
-              <div class="chart-tooltip" id="heroTooltip">2h 15m · 10AM</div>
+  <div class="hero-right">
+    <div class="yellow-circle" data-reveal="fade"></div>
+    <div class="shape-circle" data-reveal="fade">
+      <div class="shape-1"></div>
+      <div class="shape-2"></div>
+      <div class="shape-3"></div>
+    </div>
+    
+    <div class="dashboard-container">
+      <div class="dashboard-grid" data-stagger>
+        
+        <div class="card chart-card" id="heroChartCard">
+          <div class="chart-header">
+            <span class="chart-title">Activity</span>
+          </div>
+          <div class="chart-tooltip" id="heroTooltip">2h 15m · 10AM</div>
 
-              <div class="chart-body">
-                <!-- Y-axis labels -->
-                <div class="chart-y-labels">
-                  <span>2h30</span>
-                  <span>2h</span>
-                  <span>1h30</span>
-                  <span>1h</span>
-                  <span>30m</span>
-                </div>
-
-                <div class="chart-plot">
-                  <!-- Horizontal grid lines -->
-                  <div class="chart-grid">
-                    <div class="cg-line"></div>
-                    <div class="cg-line"></div>
-                    <div class="cg-line"></div>
-                    <div class="cg-line"></div>
-                    <div class="cg-line"></div>
-                  </div>
-
-                  <!-- Bars -->
-                  <div class="chart-columns">
-                    <div class="chart-col">
-                      <div class="chart-bar-wrap">
-                        <div class="chart-bar" style="--h: 25%; animation-delay: 0.4s"></div>
-                      </div>
-                      <span class="col-label" style="animation-delay: 1s">8AM</span>
-                    </div>
-
-                    <div class="chart-col">
-                      <div class="chart-bar-wrap">
-                        <div class="chart-bar" style="--h: 40%; animation-delay: 0.5s"></div>
-                      </div>
-                      <span class="col-label" style="animation-delay: 1.1s"></span>
-                    </div>
-
-                    <div class="chart-col">
-                      <div class="chart-bar-wrap">
-                        <div class="chart-bar" style="--h: 55%; animation-delay: 0.6s"></div>
-                      </div>
-                      <span class="col-label" style="animation-delay: 1.2s">9AM</span>
-                    </div>
-
-                    <div class="chart-col">
-                      <div class="chart-bar-wrap">
-                        <div class="chart-bar" style="--h: 77%; animation-delay: 0.7s"></div>
-                      </div>
-                      <span class="col-label" style="animation-delay: 1.3s"></span>
-                    </div>
-
-                    <!-- Active col — 10AM -->
-                    <div class="chart-col active-col" id="activeCol">
-                      <div class="chart-bar-wrap">
-                        <div class="chart-bar active-bar" style="--h: 93%; animation-delay: 0.8s">
-                          <div class="bar-glow"></div>
-                          <div class="bar-dot" id="hcDot"></div>
-                          <div class="bar-hover" id="hcHover"></div>
-                        </div>
-                      </div>
-                      <span class="col-label active-label" style="animation-delay: 1.4s">10AM</span>
-                    </div>
-
-                    <div class="chart-col">
-                      <div class="chart-bar-wrap">
-                        <div class="chart-bar" style="--h: 75%; animation-delay: 0.9s"></div>
-                      </div>
-                      <span class="col-label" style="animation-delay: 1.5s"></span>
-                    </div>
-
-                    <div class="chart-col">
-                      <div class="chart-bar-wrap">
-                        <div class="chart-bar" style="--h: 61%; animation-delay: 1s"></div>
-                      </div>
-                      <span class="col-label" style="animation-delay: 1.6s">11AM</span>
-                    </div>
-
-                    <div class="chart-col">
-                      <div class="chart-bar-wrap">
-                        <div class="chart-bar" style="--h: 47%; animation-delay: 1.1s"></div>
-                      </div>
-                      <span class="col-label" style="animation-delay: 1.7s"></span>
-                    </div>
-
-                    <div class="chart-col">
-                      <div class="chart-bar-wrap">
-                        <div class="chart-bar" style="--h: 68%; animation-delay: 1.2s"></div>
-                      </div>
-                      <span class="col-label" style="animation-delay: 1.8s">12PM</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="card time-card">
-              <div class="time-label">
-                <div class="time-icon"><img src="assets/images/icons/stopwatch.png" alt=" stopwatch" /></div>
-                <span>Time Duration</span>
-              </div>
-              <div class="time-value">1<span>h</span> 46<span>m</span></div>
+          <div class="chart-body">
+            <div class="chart-y-labels">
+              <span>2h30</span>
+              <span>2h</span>
+              <span>1h30</span>
+              <span>1h</span>
+              <span>30m</span>
             </div>
 
-            <div class="tasks-card-hidden">
-              <div class="card tasks-card">
-                <h4>Scheduled time for work</h4>
+            <div class="chart-plot">
+              <div class="chart-grid">
+                <div class="cg-line"></div>
+                <div class="cg-line"></div>
+                <div class="cg-line"></div>
+                <div class="cg-line"></div>
+                <div class="cg-line"></div>
+              </div>
 
-                <div class="task-item">
-                  <div class="task-checkbox"></div>
-                  <div class="task-info">
-                    <div class="task-name">Design Homepage</div>
-                    <div class="task-time">Time: 1.30 hours</div>
-                  </div>
-                  <div class="task-progress"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
-                </div>
-
-                <div class="task-item">
-                  <div class="task-checkbox checked"><img width="10" src="assets/images/icons/check.png" alt=" check" /></div>
-                  <div class="task-info">
-                    <div class="task-name">Sketsa Ilustrasi</div>
-                    <div class="task-time">Time: 2.00 hours</div>
-                  </div>
-                  <div class="task-progress progress-orange"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
-                </div>
-                <div class="task-item">
-                  <div class="task-checkbox"></div>
-                  <div class="task-info">
-                    <div class="task-name">Onboarding Design</div>
-                    <div class="task-time">Time: 3.30 hours</div>
-                  </div>
-                  <div class="task-progress progress-green"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
+              <div class="line-chart-container">
+                <img src="assets/images/Vector-1.png" class="line-chart-path" alt="Activity Wave" />
+                <div class="active-point-wrapper" style="left: 49%; top: 22%">
+                  <div class="bar-glow"></div>
+                  <div class="bar-dot" id="hcDot" style="opacity: 1; transform: translateX(-50%) scale(1)"></div>
                 </div>
               </div>
-            </div>
 
-            <div class="card todo-card">
-              <h4>To Do List</h4>
-              <div class="todo-item">
-                <div class="todo-icon"><img src="assets/images/icons/folder-icon.png" alt=" folder" /></div>
-                <div class="todo-info">
-                  <div class="todo-name">Creating Wireframe</div>
-                  <div class="todo-date">Thu, June 12</div>
-                </div>
-                <div class="todo-time">00:40:00</div>
+              <div class="chart-labels-row">
+                <span>8AM</span>
+                <span>9AM</span>
+                <span class="active-label">10AM</span>
+                <span>11AM</span>
+                <span>12PM</span>
               </div>
-              <div class="todo-item">
-                <div class="todo-icon"><img src="assets/images/icons/folder-icon.png" alt=" folder" /></div>
-                <div class="todo-info">
-                  <div class="todo-name">Research Development</div>
-                  <div class="todo-date">Mon, July 25</div>
-                </div>
-                <div class="todo-time">00:20:00</div>
-              </div>
-            </div>
-
-            <div class="card completed-card">
-              <div class="task-completed">
-                <div class="completed-badge"><img width="16" src="assets/images/icons/check.png" alt=" check " /></div>
-                <div class="completed-label">Task Completed</div>
-              </div>
-              <div class="completed-value">12</div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
 
+        <div class="card time-card">
+          <div class="time-label">
+            <div class="time-icon"><img src="assets/images/icons/stopwatch.png" alt=" stopwatch" /></div>
+            <span>Time Duration</span>
+          </div>
+          <div class="time-value">1<span>h</span> 46<span>m</span></div>
+        </div>
+
+        <div class="tasks-card-hidden">
+          <div class="card tasks-card">
+            <h4>Scheduled time for work</h4>
+            <div class="task-item">
+              <div class="task-checkbox"></div>
+              <div class="task-info">
+                <div class="task-name">Design Homepage</div>
+                <div class="task-time">Time: 1.30 hours</div>
+              </div>
+              <div class="task-progress"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
+            </div>
+            <div class="task-item">
+              <div class="task-checkbox checked"><img width="10" src="assets/images/icons/check.png" alt=" check" /></div>
+              <div class="task-info">
+                <div class="task-name">Sketsa Ilustrasi</div>
+                <div class="task-time">Time: 2.00 hours</div>
+              </div>
+              <div class="task-progress progress-orange"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
+            </div>
+            <div class="task-item">
+              <div class="task-checkbox"></div>
+              <div class="task-info">
+                <div class="task-name">Onboarding Design</div>
+                <div class="task-time">Time: 3.30 hours</div>
+              </div>
+              <div class="task-progress progress-green"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card todo-card">
+          <h4>To Do List</h4>
+          <div class="todo-item">
+            <div class="todo-icon"><img src="assets/images/icons/folder-icon.png" alt=" folder" /></div>
+            <div class="todo-info">
+              <div class="todo-name">Creating Wireframe</div>
+              <div class="todo-date">Thu, June 12</div>
+            </div>
+            <div class="todo-time">00:40:00</div>
+          </div>
+          <div class="todo-item">
+            <div class="todo-icon"><img src="assets/images/icons/folder-icon.png" alt=" folder" /></div>
+            <div class="todo-info">
+              <div class="todo-name">Research Development</div>
+              <div class="todo-date">Mon, July 25</div>
+            </div>
+            <div class="todo-time">00:20:00</div>
+          </div>
+        </div>
+
+        <div class="card completed-card">
+          <div class="task-completed">
+            <div class="completed-badge"><img width="16" src="assets/images/icons/check.png" alt=" check " /></div>
+            <div class="completed-label">Task Completed</div>
+          </div>
+          <div class="completed-value">12</div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
     <!-- feature section -->
 
     <section class="feature-section">
