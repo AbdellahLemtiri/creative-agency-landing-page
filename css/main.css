@@ -2894,3 +2894,163 @@ body {
     transform: translateX(-50%) scale(1.5);
   }
 }
+/* =============================================
+   FIX RESPONSIVE: CONTENT-1-SECTION
+   ============================================= */
+@media (max-width: 992px) {
+  .content-1-section {
+    flex-direction: column !important;
+    padding: 40px 20px !important;
+    gap: 20px !important;
+  }
+
+  /* N-centriw l-container l-kbir */
+  .content-1-left {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 450px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+
+  /* N-gadou l-goira l-safra w n-sghrouha b scale */
+  .yellow-circle-bg {
+    width: 500px !important;
+    height: 500px !important;
+    transform: scale(0.8) !important;
+    position: absolute !important;
+  }
+
+  /* N-sghrou l-grille d les cards bach dkhl f mobile */
+  .tasks-grid-3 {
+    width: 400px !important;
+    transform: scale(0.75) !important;
+    transform-origin: center center !important;
+    margin-left: -50px !important; /* Bach t-centra mzyan */
+  }
+
+  .content-1-right {
+    text-align: center !important;
+    padding: 0 10px !important;
+  }
+}
+
+/* Specific adjustment l-mobile sghir (iPhone/Android) */
+@media (max-width: 600px) {
+  .content-1-left {
+    min-height: 350px !important;
+  }
+
+  .yellow-circle-bg {
+    transform: scale(0.6) !important;
+  }
+
+  .tasks-grid-3 {
+    transform: scale(0.55) !important;
+    margin-left: -80px !important;
+  }
+
+  .content-1-title {
+    font-size: 28px !important;
+  }
+}
+
+/* =============================================
+   FIX RESPONSIVE: CONTENT-2-SECTION
+   ============================================= */
+@media (max-width: 992px) {
+  .content-2-section {
+    flex-direction: column !important; /* Kibiyn l-ktaba l-fou9 w l-cards l-t7t */
+    padding: 40px 20px !important;
+    gap: 40px !important;
+  }
+
+  .content-2-left {
+    max-width: 100% !important;
+    text-align: center !important;
+  }
+
+  .content-2-right {
+    width: 100% !important;
+    max-width: 500px !important; /* Na7miw l-grid bach mat-tsgherch bzaf */
+    height: auto !important;
+    min-height: 400px !important;
+    margin: 0 auto !important;
+    position: relative !important;
+    /* Scaling bach t-dkhl l-grid f mobile */
+    transform: scale(0.85) !important;
+    transform-origin: center center !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .content-2-right {
+    transform: scale(0.65) !important; /* Scale sghir l-mobile */
+    margin-top: -60px !important; /* N-9rboha l-ktaba */
+  }
+
+  .content-2-title {
+    font-size: 28px !important;
+  }
+}
+
+/* =============================================
+   FIX RESPONSIVE: FOOTER SECTION
+   ============================================= */
+@media (max-width: 992px) {
+  .footer-main {
+    /* Columns ywlliw 2 f kolla ster f les tablettes */
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 40px !important;
+  }
+
+  .footer-brand {
+    /* L-brand (Mixland) takhod ster kamel */
+    grid-column: 1 / -1 !important;
+    text-align: center;
+    max-width: 100% !important;
+    margin-bottom: 20px;
+  }
+
+  .footer-brand .live-chat-btn {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-section {
+    padding: 60px 20px 30px !important;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr !important;
+    text-align: center;
+    gap: 32px !important;
+  }
+
+  .footer-column h4 {
+    margin-bottom: 15px !important;
+  }
+
+  .footer-bottom {
+    flex-direction: column !important;
+    gap: 20px !important;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center !important;
+  }
+
+  .footer-logo {
+    font-size: 24px !important;
+  }
+
+  .footer-description {
+    font-size: 14px !important;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

@@ -27,153 +27,151 @@
 
     <!-- hero section -->
 
-   <section class="hero">
-  <div class="hero-left" data-reveal="left">
-    <p class="hero-subtitle">Manage your time easily</p>
-    <h1 class="hero-title">Track your time and work wisely</h1>
-    <p class="hero-description">There is a time management facility through this modern software. Effective time management allows you to achieve great results.</p>
+    <section class="hero">
+      <div class="hero-left" data-reveal="left">
+        <p class="hero-subtitle">Manage your time easily</p>
+        <h1 class="hero-title">Track your time and work wisely</h1>
+        <p class="hero-description">There is a time management facility through this modern software. Effective time management allows you to achieve great results.</p>
 
-    <div class="signup-form">
-      <input type="email" placeholder="Enter your email here" />
-      <button>Sign Up</button>
-    </div>
+        <div class="signup-form">
+          <input type="email" placeholder="Enter your email here" />
+          <button>Sign Up</button>
+        </div>
 
-    <div class="hero-features">
-      <div class="feature-item">
-        <div class="check-icon">&#10003;</div>
-        <span>No credit card is required</span>
-      </div>
-      <div class="feature-item">
-        <div class="check-icon">&#10003;</div>
-        <span>Get 15 days free trial</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="hero-right">
-    <div class="yellow-circle" data-reveal="fade"></div>
-    <div class="shape-circle" data-reveal="fade">
-      <div class="shape-1"></div>
-      <div class="shape-2"></div>
-      <div class="shape-3"></div>
-    </div>
-    
-    <div class="dashboard-container">
-      <div class="dashboard-grid" data-stagger>
-        
-        <div class="card chart-card" id="heroChartCard">
-          <div class="chart-header">
-            <span class="chart-title">Activity</span>
+        <div class="hero-features">
+          <div class="feature-item">
+            <div class="check-icon">&#10003;</div>
+            <span>No credit card is required</span>
           </div>
-          <div class="chart-tooltip" id="heroTooltip">2h 15m · 10AM</div>
+          <div class="feature-item">
+            <div class="check-icon">&#10003;</div>
+            <span>Get 15 days free trial</span>
+          </div>
+        </div>
+      </div>
 
-          <div class="chart-body">
-            <div class="chart-y-labels">
-              <span>2h30</span>
-              <span>2h</span>
-              <span>1h30</span>
-              <span>1h</span>
-              <span>30m</span>
-            </div>
+      <div class="hero-right">
+        <div class="yellow-circle" data-reveal="fade"></div>
+        <div class="shape-circle" data-reveal="fade">
+          <div class="shape-1"></div>
+          <div class="shape-2"></div>
+          <div class="shape-3"></div>
+        </div>
 
-            <div class="chart-plot">
-              <div class="chart-grid">
-                <div class="cg-line"></div>
-                <div class="cg-line"></div>
-                <div class="cg-line"></div>
-                <div class="cg-line"></div>
-                <div class="cg-line"></div>
+        <div class="dashboard-container">
+          <div class="dashboard-grid" data-stagger>
+            <div class="card chart-card" id="heroChartCard">
+              <div class="chart-header">
+                <span class="chart-title">Activity</span>
               </div>
+              <div class="chart-tooltip" id="heroTooltip">2h 15m · 10AM</div>
 
-              <div class="line-chart-container">
-                <img src="assets/images/Vector-1.png" class="line-chart-path" alt="Activity Wave" />
-                <div class="active-point-wrapper" style="left: 49%; top: 22%">
-                  <div class="bar-glow"></div>
-                  <div class="bar-dot" id="hcDot" style="opacity: 1; transform: translateX(-50%) scale(1)"></div>
+              <div class="chart-body">
+                <div class="chart-y-labels">
+                  <span>2h30</span>
+                  <span>2h</span>
+                  <span>1h30</span>
+                  <span>1h</span>
+                  <span>30m</span>
+                </div>
+
+                <div class="chart-plot">
+                  <div class="chart-grid">
+                    <div class="cg-line"></div>
+                    <div class="cg-line"></div>
+                    <div class="cg-line"></div>
+                    <div class="cg-line"></div>
+                    <div class="cg-line"></div>
+                  </div>
+
+                  <div class="line-chart-container">
+                    <img src="assets/images/Vector-1.png" class="line-chart-path" alt="Activity Wave" />
+                    <div class="active-point-wrapper" style="left: 49%; top: 22%">
+                      <div class="bar-glow"></div>
+                      <div class="bar-dot" id="hcDot" style="opacity: 1; transform: translateX(-50%) scale(1)"></div>
+                    </div>
+                  </div>
+
+                  <div class="chart-labels-row">
+                    <span>8AM</span>
+                    <span>9AM</span>
+                    <span class="active-label">10AM</span>
+                    <span>11AM</span>
+                    <span>12PM</span>
+                  </div>
                 </div>
               </div>
+            </div>
 
-              <div class="chart-labels-row">
-                <span>8AM</span>
-                <span>9AM</span>
-                <span class="active-label">10AM</span>
-                <span>11AM</span>
-                <span>12PM</span>
+            <div class="card time-card">
+              <div class="time-label">
+                <div class="time-icon"><img src="assets/images/icons/stopwatch.png" alt=" stopwatch" /></div>
+                <span>Time Duration</span>
+              </div>
+              <div class="time-value">1<span>h</span> 46<span>m</span></div>
+            </div>
+
+            <div class="tasks-card-hidden">
+              <div class="card tasks-card">
+                <h4>Scheduled time for work</h4>
+                <div class="task-item">
+                  <div class="task-checkbox"></div>
+                  <div class="task-info">
+                    <div class="task-name">Design Homepage</div>
+                    <div class="task-time">Time: 1.30 hours</div>
+                  </div>
+                  <div class="task-progress"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
+                </div>
+                <div class="task-item">
+                  <div class="task-checkbox checked"><img width="10" src="assets/images/icons/check.png" alt=" check" /></div>
+                  <div class="task-info">
+                    <div class="task-name">Sketsa Ilustrasi</div>
+                    <div class="task-time">Time: 2.00 hours</div>
+                  </div>
+                  <div class="task-progress progress-orange"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
+                </div>
+                <div class="task-item">
+                  <div class="task-checkbox"></div>
+                  <div class="task-info">
+                    <div class="task-name">Onboarding Design</div>
+                    <div class="task-time">Time: 3.30 hours</div>
+                  </div>
+                  <div class="task-progress progress-green"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
+                </div>
               </div>
             </div>
-          </div>
-        </div>
 
-        <div class="card time-card">
-          <div class="time-label">
-            <div class="time-icon"><img src="assets/images/icons/stopwatch.png" alt=" stopwatch" /></div>
-            <span>Time Duration</span>
-          </div>
-          <div class="time-value">1<span>h</span> 46<span>m</span></div>
-        </div>
-
-        <div class="tasks-card-hidden">
-          <div class="card tasks-card">
-            <h4>Scheduled time for work</h4>
-            <div class="task-item">
-              <div class="task-checkbox"></div>
-              <div class="task-info">
-                <div class="task-name">Design Homepage</div>
-                <div class="task-time">Time: 1.30 hours</div>
+            <div class="card todo-card">
+              <h4>To Do List</h4>
+              <div class="todo-item">
+                <div class="todo-icon"><img src="assets/images/icons/folder-icon.png" alt=" folder" /></div>
+                <div class="todo-info">
+                  <div class="todo-name">Creating Wireframe</div>
+                  <div class="todo-date">Thu, June 12</div>
+                </div>
+                <div class="todo-time">00:40:00</div>
               </div>
-              <div class="task-progress"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
-            </div>
-            <div class="task-item">
-              <div class="task-checkbox checked"><img width="10" src="assets/images/icons/check.png" alt=" check" /></div>
-              <div class="task-info">
-                <div class="task-name">Sketsa Ilustrasi</div>
-                <div class="task-time">Time: 2.00 hours</div>
+              <div class="todo-item">
+                <div class="todo-icon"><img src="assets/images/icons/folder-icon.png" alt=" folder" /></div>
+                <div class="todo-info">
+                  <div class="todo-name">Research Development</div>
+                  <div class="todo-date">Mon, July 25</div>
+                </div>
+                <div class="todo-time">00:20:00</div>
               </div>
-              <div class="task-progress progress-orange"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
             </div>
-            <div class="task-item">
-              <div class="task-checkbox"></div>
-              <div class="task-info">
-                <div class="task-name">Onboarding Design</div>
-                <div class="task-time">Time: 3.30 hours</div>
+
+            <div class="card completed-card">
+              <div class="task-completed">
+                <div class="completed-badge"><img width="16" src="assets/images/icons/check.png" alt=" check " /></div>
+                <div class="completed-label">Task Completed</div>
               </div>
-              <div class="task-progress progress-green"><img src="assets/images/icons/clock.png" alt=" clock" /></div>
+              <div class="completed-value">12</div>
             </div>
           </div>
         </div>
-
-        <div class="card todo-card">
-          <h4>To Do List</h4>
-          <div class="todo-item">
-            <div class="todo-icon"><img src="assets/images/icons/folder-icon.png" alt=" folder" /></div>
-            <div class="todo-info">
-              <div class="todo-name">Creating Wireframe</div>
-              <div class="todo-date">Thu, June 12</div>
-            </div>
-            <div class="todo-time">00:40:00</div>
-          </div>
-          <div class="todo-item">
-            <div class="todo-icon"><img src="assets/images/icons/folder-icon.png" alt=" folder" /></div>
-            <div class="todo-info">
-              <div class="todo-name">Research Development</div>
-              <div class="todo-date">Mon, July 25</div>
-            </div>
-            <div class="todo-time">00:20:00</div>
-          </div>
-        </div>
-
-        <div class="card completed-card">
-          <div class="task-completed">
-            <div class="completed-badge"><img width="16" src="assets/images/icons/check.png" alt=" check " /></div>
-            <div class="completed-label">Task Completed</div>
-          </div>
-          <div class="completed-value">12</div>
-        </div>
-        
       </div>
-    </div>
-  </div>
-</section>
+    </section>
     <!-- feature section -->
 
     <section class="feature-section">
@@ -574,6 +572,7 @@
         </div>
       </div>
     </section>
+
     <section class="blog-section">
       <div class="blog-header" data-reveal="up">
         <h2 class="blog-title">Read our blog to learn about time management</h2>
